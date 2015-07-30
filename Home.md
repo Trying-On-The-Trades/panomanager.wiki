@@ -2,10 +2,6 @@
 
 Trying on the Trades is a project aimed at bringing the skill trades to school aged children by utilizing spherical panoramas, virtual reaity, augmented reality and gamification to make it fun.
 
-## Road Map & Tracking
-
-View our public Trello: https://trello.com/b/AsFlP1l8/trying-on-the-trades
-
 ## System Requirements
 * MySQL version 5.0 or higher.
 
