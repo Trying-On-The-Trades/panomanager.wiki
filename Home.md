@@ -2,14 +2,6 @@
 
 Trying on the Trades is a project aimed at bringing the skill trades to school aged children by utilizing spherical panoramas, virtual reaity, augmented reality and gamification to make it fun.
 
-## System Requirements
-* MySQL version 5.0 or higher.
-
-## Recommendations
-* PHP version 5.4 or higher.
-* MySQL version 5.5 or higher.
-* The mod_rewrite Apache module.
-
 ## The WordPress Codex
 The Codex is the encyclopedia of all things WordPress. It is the most comprehensive source of information for WordPress available.
 
